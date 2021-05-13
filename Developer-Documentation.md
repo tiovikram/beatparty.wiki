@@ -8,23 +8,22 @@ To clone a copy of the repository using git:
 1. Check that you have the latest version of `git` running.  
   `git --version`  
 2. Clone the repository to your local machine.  
-   2.1 Using HTTPS:  
+   - Using HTTPS:  
       `git clone https://github.com/v-subbiah/beatparty.git`  
-   2.2 Using SSH:  
-      `git clone git@github.com:v-subbiah/beatparty.git`  
-  
+   - Using SSH:  
        ⚠️  Note: SSH keys for your local machine need to be setup on GitHub prior to cloning  
+      `git clone git@github.com:v-subbiah/beatparty.git`  
   
 ### Directory structure layout
 ---
 #### Source Code
 The source code is within the `/src/main` folder which is divided into subfolders for the front-end, back-end and back-end resources.
   
-* Front End source code:*  
+- **Front End source code:**  
 Under `src/main/`, the `interface/src` folder contains the Typescript front-end components with the CSS files for each component.  
 The naming convention used for `.tsx` files and `.css` files is `<component-name>.tsx` and the corresponding CSS file as `<component-name.css>`  
   
-* Back End source code:*  
+- **Back End source code:**  
 Under `src/main`, the `java/com/beatparty/beatpartyapp` folder contains the source code for the back-end server.
   
 It is further subdivided into three sub-folders.  
