@@ -10,9 +10,8 @@ To clone a copy of the repository using git:
    2.1 Using HTTPS:  
       `git clone https://github.com/v-subbiah/beatparty.git`  
    2.2 Using SSH:  
-      `git clone git@github.com:v-subbiah/beatparty.git`  
-  
        ⚠️  Note: SSH keys for your local machine need to be setup on GitHub prior to cloning  
+      `git clone git@github.com:v-subbiah/beatparty.git`  
   
 ### Directory structure layout
 #### Source Code
