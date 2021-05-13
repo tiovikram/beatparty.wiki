@@ -1,7 +1,6 @@
 ## Developer Documentation
 
 ### How to obtain the source code
----
 The front-end and back-end source code are both contained within the same repository: `https://github.com/v-subbiah/beatparty`  
   
 To clone a copy of the repository using git:  
@@ -15,7 +14,6 @@ To clone a copy of the repository using git:
       `git clone git@github.com:v-subbiah/beatparty.git`  
   
 ### Directory structure layout
----
 #### Source Code
 The source code is within the `/src/main` folder which is divided into subfolders for the front-end, back-end and back-end resources.
   
@@ -43,13 +41,9 @@ It contains unit tests for the back-end source code under `src/main/java/com/bea
 The resources folder contains configuration files, such as the application.properties used by SpringBoot to store initialization properties of the backend server.  
   
 ### How to build the software.
----
   
 ### How to test the software.
----
   
 ### How to add new tests.
----
   
 ### How to build a release of the software.
----
