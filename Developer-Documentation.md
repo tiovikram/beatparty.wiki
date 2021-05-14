@@ -1,5 +1,18 @@
 ## Developer Documentation
 
+### Table of Contents
+1. [How to obtain the source code](#how-to-obtain-the-source-code)  
+2. [Directory structure layout](#directory-structure-layout)    
+   2.1 [Source Code](#source-code)  
+   2.2 [Test Files](#test-files)  
+   2.3 [Application Resources](#application-resources)  
+3. [How to build the software](#how-to-build-the-software)  
+   3.1 [Building the frontend](#building-the-frontend)  
+   3.2 [Building the backend](#building-the-backend)  
+4. [How to test the software](#how-to-test-the-software)  
+5. [How to add new tests](#how-to-add-new-tests)  
+6. [How to build a release of the software](#how-to-build-a-release-of-the-software)  
+  
 ### How to obtain the source code
 The front-end and back-end source code are both contained within the same repository: `https://github.com/v-subbiah/beatparty`  
   
@@ -41,6 +54,43 @@ It contains unit tests for the back-end source code under `src/main/java/com/bea
 The resources folder contains configuration files, such as the application.properties used by SpringBoot to store initialization properties of the backend server.  
   
 ### How to build the software.
+#### Building the frontend
+1. Install npm
+[Instructions to install npm](https://www.npmjs.com/get-npm)
+2. Ensure that your working directory is the root directory of the repository.
+```
+   $ pwd
+   <local_filepath>/beatparty/
+```
+3. Change your working directory to the `src/main/interface` directory
+```
+   $ cd src/main/interface
+```
+4. Install the dependencies for the front-end application
+```
+   $ npm install
+```
+5. Run the npm development server on your local machine
+```
+   $ npm start
+```
+
+#### Building the backend
+1. Install Java 11 or greater using either the Oracle package or OpenJDK package  
+[Instructions to install Oracle Java 11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or [Instructions to install OpenJDK 11](https://openjdk.java.net/projects/jdk/11/)  
+2. Install Maven  
+[Instructions to install Maven](https://maven.apache.org/install.html)  
+3. Ensure that your working directory is the root directory of the repository.
+```
+   $ pwd
+   <local_filepath>/beatparty/
+```
+4. Run the maven wrapper file to build and run the backend
+```
+   $ ./mvnw spring-boot:run
+```
+  
+⚠️  Note: For the front-end client to communicate with the back-end server, the back-end server must be run before the front-end client.  
   
 ### How to test the software.
   
