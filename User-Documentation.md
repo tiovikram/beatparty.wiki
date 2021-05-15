@@ -24,9 +24,14 @@ BeatParty lets the users be the ones who decide what’s popular. With music cha
 > "Not everyone can become a great artist, but a great artist can come from anywhere!" - Anton Ego, Ratatouille (2007)
   
 ### How to install the software
-  
+
+Music fans do not need to install our software. They can easily access our platform at (Insert URL here). No installation necessary!
+
 ### How to run the software
   
+The only thing that music fans need to run our software is an internet connection. Music fans can access our platform at (Insert URL here) to 
+discover new music today!
+
 ### How to use the software
 
 The BeatParty application has four main functions for end-users:
