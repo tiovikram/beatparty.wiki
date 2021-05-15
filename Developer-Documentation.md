@@ -37,7 +37,7 @@ The naming convention used for `.tsx` files and `.css` files is `<component-name
 - **Back End source code:**  
 Under `src/main`, the `java/com/beatparty/beatpartyapp` folder contains the source code for the back-end server.
   
-It is further subdivided into three sub-folders.  
+The beatpartyapp folder is further subdivided into three sub-folders.  
 1. The `controller` folder contains API definitions/logic
 2. The `dao` folder contains classes to interact with database
 3. The `entity` folder contains Java classes representing the POJOs, such as `Song.java`
