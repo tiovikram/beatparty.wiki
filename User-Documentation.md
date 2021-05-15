@@ -28,7 +28,35 @@ BeatParty lets the users be the ones who decide what’s popular. With music cha
 ### How to run the software
   
 ### How to use the software
-  
+
+The BeatParty application has four main functions for end-users:
+
+#### Function 1: Seeing a list of top-rated songs:
+         Music fans can see a list of the top-rated songs chosen by their peers by clicking the button that says ‘See Top Songs’ at the top of the web 
+         page. The songs are ranked by the number of votes given to them by other users of the BeatParty application. 
+
+#### Function 2: Seeing a list of songs regardless of their ratings:
+         Music fans can discover new music regardless of rating by clicking the ‘Shuffle’ button at the top of the web page. 
+         Discovering new music that may not currently have the highest ratings using the application allows music fans to 
+         organically become early adopters of new music and promote it amongst their friends. Unlike other music platforms, BeatParty
+         helps music fans discover new music in an unbiased manner: our 'Shuffle' function presents music fans with a truly random
+         set of songs and does not promote certain types of music over others.
+
+#### Function 3: Liking songs on the platform:
+         Music fans can promote a song on the BeatParty application by 'upvoting' a particular song. To 'upvote' a particular song on BeatParty, a music
+         fan can simply click on the "thumbs-up" icon next to the song that the fan likes. Once a music fan clicks on the "thumbs-up" icon to upvote a 
+         song, the icon will turn yellow, indicating that the fan has successfully upvoted the song. 
+         If a music fan decides they no longer want to be upvote a 
+         certain song, they can click on the "thumbs-up" button again to remove their upvote the song. Once a music fan clicks on the "thumbs-up" icon to 
+         remove an upvote for a song, the icon will turn gray, indicating that the fan has successfully removed their upvote for a song.
+
+#### Function 4: Uploading new songs to the platform:
+         Music fans can upvote new music to BeatParty by clicking on the “Upload a Song” button. Clicking on the "Upload a Song" button reveals 3 fields 
+         that allow a fan to input the name of a song, the name of the artist who performed the song, and a link to the song.
+         Once a music fan enters the name of the song they want to upload, the artist who performed the song, and a link to the song, they can click on  
+         the “Submit Song Selection” button to add the song to the BeatParty platform. Now that the song is stored on the BeatParty 
+         platform, other music fans can now listen to and upvote the newly uploaded song.
+
 ### How to report a bug
   
 ### Known Bugs
