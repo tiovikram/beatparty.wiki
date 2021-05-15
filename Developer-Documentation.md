@@ -93,7 +93,67 @@ The resources folder contains configuration files, such as the application.prope
 ⚠️  Note: For the front-end client to communicate with the back-end server, the back-end server must be run before the front-end client.  
   
 ### How to test the software.
+#### Testing the backend
+1. Install Java 11 or greater using either the Oracle package or OpenJDK package  
+[Instructions to install Oracle Java 11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or [Instructions to install OpenJDK 11](https://openjdk.java.net/projects/jdk/11/)  
+2. Install Maven  
+[Instructions to install Maven](https://maven.apache.org/install.html)  
+3. Ensure that your working directory is the root directory of the repository.
+```
+   $ pwd
+   <local_filepath>/beatparty/
+```
+4. Run the maven test script  
+```
+   $ mvn test
+```
+   
+⚠️  Note: The front-end UI cannot be tested using automated testing since it is difficult to mock user behaviour.
   
 ### How to add new tests.
+1. Ensure that your working directory is the root directory of the repository.
+```
+   $ pwd
+   <local_filepath>/beatparty/
+```
+2. Change your working directory to the directory with the tests.  
+```
+   $ cd src/test/java/com/beatparty/beatpartyapp
+```
+3. Create a new Java test class titled `<test_name>Test.java`  
+  
+   **Example:**  
+```
+  $ touch NewApplicationTest.java
+```
+4. Import the appropriate packages into the test class  
+```java
+   import org.junit.jupiter.api.Test;
+   import org.junit.jupiter.api.Assertions;
+   import org.springframework.boot.test.context.SpringBootTest;
+```
+5. Mark the class decleration with `@SpringBootTest` and the test methods with `@Test`  
+   Use assertions to compare expected output with actual output  
+  
+   **Example:**  
+```java
+   @SpringBootTest
+   public class NewApplicationTest {
+
+   ...
+
+       @Test 
+       public void nonNullReturnTest() {
+           Assertions.assertNonNull(testReturnValue);
+       }
+
+       @Test
+       public void exampleTest() {
+           Asssertions.assertEquals(expectedValue, actualValue);
+       }
+
+   }
+```
   
 ### How to build a release of the software.
+🛑 TODO: To be done once Ansh and Yasin deploy the application.
