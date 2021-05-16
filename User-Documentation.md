@@ -43,24 +43,14 @@ The BeatParty application has four main functions for end-users:
 > Music fans can discover new music regardless of rating by clicking the ‘Shuffle’ button at the top of the web page. Discovering new music that may not currently have the highest ratings using the application allows music fans to organically become early adopters of new music and promote it amongst their friends. Unlike other music platforms, BeatParty helps music fans discover new music in an unbiased manner: our 'Shuffle' function presents music fans with a truly random set of songs and does not promote certain types of music over others.
 
 #### Function 3: Liking songs on BeatParty:
-         Music fans can promote a song on the BeatParty application by 'upvoting' a particular song. To 'upvote' a particular song on BeatParty, a music
-         fan can simply click on the "thumbs-up" icon next to the song that the fan likes. Once a music fan clicks on the "thumbs-up" icon to upvote a 
-         song, the icon will turn yellow, indicating that the fan has successfully upvoted the song. 
-         If a music fan decides they no longer want to be upvote a 
-         certain song, they can click on the "thumbs-up" button again to remove their upvote the song. Once a music fan clicks on the "thumbs-up" icon to 
-         remove an upvote for a song, the icon will turn gray, indicating that the fan has successfully removed their upvote for a song.
+> Music fans can promote a song on the BeatParty application by 'upvoting' a particular song. To 'upvote' a particular song on BeatParty, a music fan can simply click on the "thumbs-up" icon next to the song that the fan likes. Once a music fan clicks on the "thumbs-up" icon to upvote a song, the icon will turn yellow, indicating that the fan has successfully upvoted the song. If a music fan decides they no longer want to be upvote a certain song, they can click on the "thumbs-up" button again to remove their upvote the song. Once a music fan clicks on the "thumbs-up" icon to remove an upvote for a song, the icon will turn gray, indicating that the fan has successfully removed their upvote for a song.
 
 #### Function 4: Uploading new songs to BeatParty:
-         Music fans can upvote new music to BeatParty by clicking on the “Upload a Song” button. Clicking on the "Upload a Song" button reveals 3 fields 
-         that allow a fan to input the name of a song, the name of the artist who performed the song, and a link to the song.
-         Once a music fan enters the name of the song they want to upload, the artist who performed the song, and a link to the song, they can click on  
-         the “Submit Song Selection” button to add the song to the BeatParty platform. Now that the song is stored on the BeatParty 
-         platform, other music fans can now listen to and upvote the newly uploaded song.
+> Music fans can upvote new music to BeatParty by clicking on the “Upload a Song” button. Clicking on the "Upload a Song" button reveals 3 fields that allow a fan to input the name of a song, the name of the artist who performed the song, and a link to the song. Once a music fan enters the name of the song they want to upload, the artist who performed the song, and a link to the song, they can click on the “Submit Song Selection” button to add the song to the BeatParty platform. Now that the song is stored on the BeatParty platform, other music fans can now listen to and upvote the newly uploaded song.
 
 #### Function 5: Providing feedback to the developers of BeatParty:
-         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. Clicking on the "Give Feedback" button
-
-
+> Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. Clicking on the "Give Feedback" button
+  
 ### How to report a bug
 
 
