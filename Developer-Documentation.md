@@ -120,7 +120,7 @@ The resources folder contains configuration files, such as the application.prope
 ```
    $ cd src/test/java/com/beatparty/beatpartyapp
 ```
-3. Create a new Java test class titled `<test_name>Test.java`  
+3. Create a new Java test class titled `<class_name>Test.java` where `class_name` is the name of the class that will be unit tested.
   
    **Example:**  
 ```
@@ -132,7 +132,7 @@ The resources folder contains configuration files, such as the application.prope
    import org.junit.jupiter.api.Assertions;
    import org.springframework.boot.test.context.SpringBootTest;
 ```
-5. Mark the class decleration with `@SpringBootTest` and the test methods with `@Test`  
+5. Mark the class declaration with `@SpringBootTest` and the test methods with `@Test`  
    Use assertions to compare expected output with actual output  
   
    **Example:**  
