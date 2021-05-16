@@ -55,9 +55,8 @@ team that builds the BeatParty applications.
 
 
 ### How to report a bug
-> Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
-Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit any bugs that they find to the software 
-development team that builds the BeatParty applications.
+Bugs can be reported using [this form](https://forms.gle/Q8QB87Eud7BMbkBg8)
 
 ### Known Bugs
+Known bugs and their statuses can be viewed [here](https://docs.google.com/spreadsheets/d/16J0mC41MM_DhOiK8356yEZN4aLCUgVXj2tZnjuu54zc/edit?usp=sharing)
   
