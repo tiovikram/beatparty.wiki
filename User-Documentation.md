@@ -37,15 +37,10 @@ discover new music today!
 The BeatParty application has four main functions for end-users:
 
 #### Function 1: Seeing a list of top-rated songs:
-         Music fans can see a list of the top-rated songs chosen by their peers by clicking the button that says ‘See Top Songs’ at the top of the web 
-         page. The songs are ranked by the number of votes given to them by other users of the BeatParty application. 
+> Music fans can see a list of the top-rated songs chosen by their peers by clicking the button that says ‘See Top Songs’ at the top of the web page. The songs are ranked by the number of votes given to them by other users of the BeatParty application. 
 
 #### Function 2: Seeing a list of songs regardless of their ratings:
-         Music fans can discover new music regardless of rating by clicking the ‘Shuffle’ button at the top of the web page. 
-         Discovering new music that may not currently have the highest ratings using the application allows music fans to 
-         organically become early adopters of new music and promote it amongst their friends. Unlike other music platforms, BeatParty
-         helps music fans discover new music in an unbiased manner: our 'Shuffle' function presents music fans with a truly random
-         set of songs and does not promote certain types of music over others.
+> Music fans can discover new music regardless of rating by clicking the ‘Shuffle’ button at the top of the web page. Discovering new music that may not currently have the highest ratings using the application allows music fans to organically become early adopters of new music and promote it amongst their friends. Unlike other music platforms, BeatParty helps music fans discover new music in an unbiased manner: our 'Shuffle' function presents music fans with a truly random set of songs and does not promote certain types of music over others.
 
 #### Function 3: Liking songs on BeatParty:
          Music fans can promote a song on the BeatParty application by 'upvoting' a particular song. To 'upvote' a particular song on BeatParty, a music
