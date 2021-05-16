@@ -49,11 +49,15 @@ The BeatParty application has four main functions for end-users:
 > Music fans can upvote new music to BeatParty by clicking on the “Upload a Song” button. Clicking on the "Upload a Song" button reveals 3 fields that allow a fan to input the name of a song, the name of the artist who performed the song, and a link to the song. Once a music fan enters the name of the song they want to upload, the artist who performed the song, and a link to the song, they can click on the “Submit Song Selection” button to add the song to the BeatParty platform. Now that the song is stored on the BeatParty platform, other music fans can now listen to and upvote the newly uploaded song.
 
 #### Function 5: Providing feedback to the developers of BeatParty:
-> Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. Clicking on the "Give Feedback" button
-  
+> Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
+Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit feedback to the software development
+team that builds the BeatParty applications.
+
+
 ### How to report a bug
-
-
+> Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
+Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit any bugs that they find to the software 
+development team that builds the BeatParty applications.
 
 ### Known Bugs
   
