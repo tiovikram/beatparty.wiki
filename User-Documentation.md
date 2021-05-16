@@ -25,11 +25,11 @@ BeatParty lets the users be the ones who decide what’s popular. With music cha
   
 ### How to install the software
 
-Music fans do not need to install our software. They can easily access our platform at [website](insert url here). No installation necessary!
+Music fans do not need to install our software. They can easily access our platform at [website](⚠️ insert url here). No installation necessary!
 
 ### How to run the software
   
-The only thing that music fans need to run our software is an internet connection. Music fans can access our platform at [website](insert url here) to 
+The only thing that music fans need to run our software is an internet connection. Music fans can access our platform at [website](⚠️ insert url here) to 
 discover new music today!
 
 ### How to use the software
@@ -63,15 +63,10 @@ The BeatParty application has four main functions for end-users:
          platform, other music fans can now listen to and upvote the newly uploaded song.
 
 #### Function 5: Providing feedback to the developers of BeatParty:
-         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
-         Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit feedback to the software development
-         team that builds the BeatParty applications.
+         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. Clicking on the "Give Feedback" button
 
 
 ### How to report a bug
-         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
-         Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit any bugs that they find to the software 
-         development team that builds the BeatParty applications.
 
 
 
