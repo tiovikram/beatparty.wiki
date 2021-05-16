@@ -63,10 +63,15 @@ The BeatParty application has four main functions for end-users:
          platform, other music fans can now listen to and upvote the newly uploaded song.
 
 #### Function 5: Providing feedback to the developers of BeatParty:
-         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. Clicking on the "Give Feedback" button
+         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
+         Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit feedback to the software development
+         team that builds the BeatParty applications.
 
 
 ### How to report a bug
+         Music fans can provide feedback to the developers of BeatParty by clicking on the "Give Feedback" button. 
+         Clicking on the "Give Feedback" button redirects music fans to a form that allows users to submit any bugs that they find to the software 
+         development team that builds the BeatParty applications.
 
 
 
