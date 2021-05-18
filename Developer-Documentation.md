@@ -10,8 +10,11 @@
    3.1 [Building the frontend](#building-the-frontend)  
    3.2 [Building the backend](#building-the-backend)  
 4. [How to test the software](#how-to-test-the-software)  
+   4.1 [Testing the backend](#testing-the-backend)  
 5. [How to add new tests](#how-to-add-new-tests)  
 6. [How to build a release of the software](#how-to-build-a-release-of-the-software)  
+   6.1 [Deploying the frontend to GitHub Pages](#deploying-the-frontend-to-github-pages)  
+   6.2 [Deploying the backend to Azure](#deploying-the-backend-to-azure)  
   
 ### How to obtain the source code
 The front-end and back-end source code are both contained within the same repository: `https://github.com/v-subbiah/beatparty`  
@@ -156,4 +159,45 @@ The resources folder contains configuration files, such as the application.prope
 ```
   
 ### How to build a release of the software.
+#### Deploying the frontend to GitHub Pages
+1. Ensure that your working directory is the root directory of the repository.
+```
+   $ pwd
+   <local_filepath>/beatparty/
+```
+2. Checkout the branch named `deploy-branch`
+```
+   $ git fetch origin deploy-branch
+   ...
+   From github.com:v-subbiah/beatparty
+   * branch            deploy-branch -> FETCH_HEAD
+
+   $ git checkout origin/deploy-branch
+   Note: switching to 'origin/deploy-branch'.
+
+   You are in 'detached HEAD' state. You can look around, make experimental
+   ...
+   HEAD is now at <commit_id> <commit_message>
+
+   $ git switch -c deploy-branch
+   Switched to branch 'deploy-branch'
+   Your branch is up to date with 'origin/deploy-branch'.
+```
+3. Navigate to the `src/main/interface` directory  
+```
+   $ cd src/main/interface
+```
+4. Make sure `npm` is installed, else [install it](https://www.npmjs.com/get-npm)  
+5. Install the gh-pages package
+```
+   $ npm install --save gh-pages
+```
+6. Build and deploy the application to push a new commit to the remote `gh-pages` branch  
+```
+   $ npm run deploy
+```
+  
+The GitHub repository is automatically configured to run the application from the remote `gh-pages` branch to `https://v-subbiah.github.io/beatparty`. Visit the [URL](https://v-subbiah.github.io/beatparty) to see the result of the deployed application.  
+  
+#### Deploying the backend to Azure
 🛑 TODO: To be done once Ansh and Yasin deploy the application.
