@@ -51,7 +51,7 @@ The folder also contains a `BeatpartyappApplication.java` class which serves as 
 The test code is contained within `/src/test` folder
 The `src/test/java` folder mirrors the structure of the `src/main/java` folder
   
-It contains unit tests for the back-end source code under `src/main/java/com/beatparty/beatpartyapp`  
+It contains unit and integration tests for the back-end source code under `src/main/java/com/beatparty/beatpartyapp`  
   
 #### Application Resources
 The resources folder contains configuration files, such as the application.properties used by SpringBoot to store initialization properties of the backend server.  
