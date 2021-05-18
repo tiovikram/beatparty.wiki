@@ -30,11 +30,11 @@ BeatParty lets the users be the ones who decide what’s popular. With music cha
   
 ### How to install the software
 
-Music fans do not need to install our software. They can easily access our platform at [website](https://v-subbiah.github.io/beatparty). No installation necessary!
+Music fans do not need to install our software. They can easily access our platform at [website](https://beatparty.azurewebsites.net). No installation necessary!
 
 ### How to run the software
   
-The only thing that music fans need to run our software is an internet connection. Music fans can access our platform at [website](https://v-subbiah.github.io/beatparty) to 
+The only thing that music fans need to run our software is an internet connection. Music fans can access our platform at [website](https://beatparty.azurewebsites.net) to 
 discover new music today!
 
 ### How to use the software
