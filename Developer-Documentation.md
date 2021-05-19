@@ -198,6 +198,4 @@ The resources folder contains configuration files, such as the application.prope
 ```
   
 The GitHub repository is automatically configured to run the application from the remote `gh-pages` branch to `https://v-subbiah.github.io/beatparty`. Visit the [URL](https://v-subbiah.github.io/beatparty) to see the result of the deployed application.  
-  
-#### Deploying the backend to Azure
-🛑 TODO: To be done once Ansh and Yasin deploy the application.
+
