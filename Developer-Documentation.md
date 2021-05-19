@@ -119,11 +119,11 @@ The resources folder contains configuration files, such as the application.prope
    $ pwd
    <local_filepath>/beatparty/
 ```
-2. Change your working directory to the directory with the tests.  
+2. Change your working directory to the directory with the tests. 
 ```
    $ cd src/test/java/com/beatparty/beatpartyapp
 ```
-3. Create a new Java test class titled `<class_name>Test.java` where `class_name` is the name of the class that will be unit tested.
+3. Create a new Java test class titled `<class_name>Test.java` where `class_name` is the name of the class that will be unit tested. For integration tests, use `<class_name>IntegrationTest.java` as the title.
   
    **Example:**  
 ```
