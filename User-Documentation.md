@@ -29,13 +29,40 @@ BeatParty lets the users be the ones who decide what’s popular. With music cha
 > "Not everyone can become a great artist, but a great artist can come from anywhere!" - Anton Ego, Ratatouille (2007)
   
 ### How to install the software
-
-Music fans do not need to install our software. They can easily access our platform at [website](https://beatparty.azurewebsites.net). No installation necessary!
+1. Clone the `beatparty` repository
+   - Using HTTPS:  
+      `git clone https://github.com/v-subbiah/beatparty.git`  
+   - Using SSH:  
+       ⚠️  Note: SSH keys for your local machine need to be setup on GitHub prior to cloning  
+      `git clone git@github.com:v-subbiah/beatparty.git`  
+2. Install npm
+[Instructions to install npm](https://www.npmjs.com/get-npm)
+3. Install Maven  
+[Instructions to install Maven](https://maven.apache.org/install.html)  
 
 ### How to run the software
-  
-The only thing that music fans need to run our software is an internet connection. Music fans can access our platform at [website](https://beatparty.azurewebsites.net) to 
-discover new music today!
+1. Change your working directory to the `src/main/interface` directory 
+```
+   $ cd src/main/interface
+```
+2. Install the dependencies for the front-end application
+```
+   $ npm install
+```
+3. Run the npm development server on your local machine
+```
+   $ npm start
+```
+4. In a different terminal, ensure that your working directory is the root directory of the repository.
+```
+   $ pwd
+   <local_filepath>/beatparty/
+```
+5. Run the maven wrapper file to build and run the backend
+```
+   $ ./mvnw spring-boot:run
+```
+6. Go to `http://localhost:3000` in your favorite browser and enjoy!
 
 ### How to use the software
 
