@@ -69,13 +69,14 @@ BeatParty lets the users be the ones who decide what’s popular. With music cha
 The BeatParty application has four main functions for end-users:
   
 #### Use Case 1
-**Seeing a list of top-rated songs**  
-> Music fans can see a list of the top-rated songs chosen by their peers by clicking the button that says ‘See Top Songs’ at the top of the web page. The songs are ranked by the number of votes given to them by other users of the BeatParty application. 
+**Logging into the BeatParty platform using Google Sign-in**  
+> Music fans can sign in to the BeatParty platform using the Google Sign-in button. After a music fan has logged in, they can upvote songs of their choosing. Additionally, a given users' upvotes are saved with their account, so the list of songs that they have upvoted is saved with their profile.
   
-1. From any page, click the top songs button
+1. From the main page, click the Log-in button
     
-2. The top songs are shown sorted in descending order of number of votes
-  
+2. Enter your Google credentials into the pop-up window that appears.
+
+3. Click 'enter' in the pop-up to log into BeatParty.   
   
 #### Use Case 2
 **Seeing a list of songs regardless of their ratings**  
@@ -88,7 +89,7 @@ The BeatParty application has four main functions for end-users:
   
 #### Use Case 3  
 **Liking songs on BeatParty**  
-> Music fans can promote a song on the BeatParty application by 'upvoting' a particular song. To 'upvote' a particular song on BeatParty, a music fan can simply click on the "thumbs-up" icon next to the song that the fan likes. Once a music fan clicks on the "thumbs-up" icon to upvote a song, the icon will turn yellow, indicating that the fan has successfully upvoted the song. If a music fan decides they no longer want to be upvote a certain song, they can click on the "thumbs-up" button again to remove their upvote the song. Once a music fan clicks on the "thumbs-up" icon to remove an upvote for a song, the icon will turn gray, indicating that the fan has successfully removed their upvote for a song.  
+> Music fans can promote a song on the BeatParty application by 'upvoting' a particular song. To 'upvote' a particular song on BeatParty, a music fan must first log into the Google account. Once the music fan has logged into BeatParty using Google Sign-in, they can simply click on the "thumbs-up" icon next to the song that the fan likes. Once a music fan clicks on the "thumbs-up" icon to upvote a song, the icon will turn yellow, indicating that the fan has successfully upvoted the song. If a music fan decides they no longer want to be upvote a certain song, they can click on the "thumbs-up" button again to remove their upvote the song. Once a music fan clicks on the "thumbs-up" icon to remove an upvote for a song, the icon will turn gray, indicating that the fan has successfully removed their upvote for a song.  
   
 1. Click the upvote element's upvote button to upvote a song  
    *Note:* the upvote button is the thumbs up symbol, whereas the number below registers the number of upvotes  
